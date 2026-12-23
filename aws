@@ -1,0 +1,16 @@
+LINUX DAY 4 – USER MANAGEMENT, GROUPS AND FILE PERMISSIONS
+===========================================================
+
+CLASS NOTES
+-----------
+These notes cover Linux user management, group management, file ownership and permissions, with commands and practical examples.
+
+1. LINUX USERS
+--------------
+Linux supports multiple users. Each user has a separate account and permissions.
+
+Important user types:
+- Root user: Superuser with administrative privileges. UID is normally 0.
+- System users: Accounts generally created for services and system processes.
+- Regular users: Accounts used by people to log in and work.
+
