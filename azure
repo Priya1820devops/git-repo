@@ -1,0 +1,7 @@
+In Git, Clone, Pull, and Push are the most commonly used commands to work with remote repositories such as GitHub, GitLab and Bitbucket.
+
+Let's understand with a real-time project example.
+1. Git Clone (git clone)
+What is Clone?
+
+Clone is used to download an entire remote Git repository to your local system for the first time.
